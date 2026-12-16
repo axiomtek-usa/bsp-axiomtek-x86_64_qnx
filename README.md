@@ -130,6 +130,7 @@ The repository currently provides QNX BSP support for the following Axiomtek pla
 
 | Platform | QNX SDP Version | Product Branch | Status |
 |:---:|:---:|:---:|:---:|
+| **MANO561** | 8.0.5 | [`mano561`](../../tree/mano561) | Available |
 | **tBOX210** | 8.0.5 | [`tbox210`](../../tree/tbox210) | Available |
 | **IPC920** | 8.0.5 | [`ipc920`](../../tree/ipc920) | Available |
 | **MANO566** | 8.0.5 | [`mano566`](../../tree/mano566) | Available |
@@ -254,7 +255,7 @@ qnx-industrial-pc-guide/
 |   +-- README.md
 |   +-- LICENSE.md
 |
-+-- tbox210
++-- mano561
 |   +-- README.md
 |   +-- LICENSE.md
 |   +-- src/
@@ -266,6 +267,10 @@ qnx-industrial-pc-guide/
 |   +-- manifest
 |   +-- source.xml
 |   +-- docs/
+|
++-- tbox210
+|   +-- README.md
+|   +-- ...
 |
 +-- ipc920
 |   +-- README.md
@@ -307,7 +312,7 @@ qnx-industrial-pc-guide/
 
 > **Note:** 
 > 
-> **tbox210**, **ipc920**,**mano566**, **shb160**, **mano560**, **ico330**, **imb540**, **pico338**, **kiwi330**, and **capa322** are Git
+> **mano561**, **tbox210**, **ipc920**,**mano566**, **shb160**, **mano560**, **ico330**, **imb540**, **pico338**, **kiwi330**, and **capa322** are Git
 > branches, not directories within the main branch.
 
 
@@ -555,6 +560,7 @@ deployment**.
 
 Select the appropriate product branch to access its hardware validation guide:
 
+- [**MANO561 Validation Guide**](../../tree/mano561/docs/validation-qnx-8.0.5-mano561.md)
 - [**tBOX210 Validation Guide**](../../tree/tbox210/docs/validation-qnx-8.0.5-tbox210.md)
 - [**IPC920 Validation Guide**](../../tree/ipc920/docs/validation-qnx-8.0.5-ipc920.md)
 - [**MANO566 Validation Guide**](../../tree/mano566/docs/validation-qnx-8.0.5-mano566.md)
